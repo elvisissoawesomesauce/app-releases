@@ -3,9 +3,6 @@
 **EAS (Elvis's AutoShifter)** is a complete external movement, timing, and visual overlay utility built specifically for **Volleyball Legends**.
 
 💬 **Join our Discord for license keys, setup guides, configs & support:** https://discord.gg/vk6phmx3NG
-# 🏐 EAS v1.0 — Full Feature List
-
-**EAS (Elvis's AutoShifter)** is a complete external movement, timing, and visual overlay utility built specifically for **Volleyball Legends**.
 
 ## ⚡ Core Movement & Air Tech
 * **Jump Auto-Shift:** Automatically engages Shift-Lock on jump so your camera and aerial alignment stay locked without extra inputs.
